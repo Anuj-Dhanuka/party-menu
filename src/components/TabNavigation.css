@@ -1,0 +1,48 @@
+.tab-navigation {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 16px;
+  margin-top: 16px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.tab-navigation::-webkit-scrollbar {
+  display: none;
+}
+
+.tab-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border: 1px solid #adadad;
+  border-radius: 6px;
+  background: #ffffff;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.36;
+  color: #1c1c1c;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+  min-width: fit-content;
+}
+
+.tab-button:hover {
+  background: #f5f5f5;
+}
+
+.tab-button.active {
+  background: #ff941a;
+  border-color: #ff941a;
+  color: #ffffff;
+  font-weight: 700;
+}

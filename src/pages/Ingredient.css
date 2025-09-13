@@ -1,0 +1,238 @@
+.ingredient-page {
+  width: 100%;
+  min-height: 815px;
+  background: #ffffff;
+  font-family: 'Open Sans', sans-serif;
+  position: relative;
+  z-index: 2;
+}
+
+.ingredient-content {
+  padding: 0 20px 40px;
+}
+
+.dish-image-container {
+  display: flex;
+  margin: 24px 0;
+}
+
+.dish-image-large {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f0f0f0;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dish-image-large img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dish-placeholder-large {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, #f0f0f0 25%, transparent 25%), 
+              linear-gradient(-45deg, #f0f0f0 25%, transparent 25%), 
+              linear-gradient(45deg, transparent 75%, #f0f0f0 75%), 
+              linear-gradient(-45deg, transparent 75%, #f0f0f0 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}
+
+.dish-info-section {
+  margin-bottom: 32px;
+}
+
+.dish-title-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.dish-title {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.36;
+  color: #242424;
+  margin: 0;
+}
+
+.add-remove-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 16px;
+  min-width: 60px;
+  height: 32px;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1.36;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.add-remove-button.add {
+  color: #73ae78;
+  border-color: #73ae78;
+}
+
+.add-remove-button.remove {
+  color: #ff941a;
+  border-color: #ff941a;
+}
+
+.dish-description-full {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.36;
+  color: #2e2e2e;
+  margin: 0 0 16px 0;
+}
+
+.dish-meta {
+  margin-bottom: 16px;
+}
+
+.dish-icon-section {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dish-icon-section img {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.dish-icon-section img:not([src]) {
+  display: none;
+}
+
+.ingredient-button-active {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  background: none;
+  border: none;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1.36;
+  color: #ff8800;
+  cursor: pointer;
+  padding: 0;
+}
+
+.ingredients-section {
+  margin-top: 32px;
+}
+
+.ingredients-header {
+  margin-bottom: 16px;
+}
+
+.ingredients-title {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.36;
+  color: #1c1c1c;
+  margin: 0 0 8px 0;
+}
+
+.serving-info {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.36;
+  color: #1c1c1c;
+}
+
+.ingredients-divider {
+  width: 320px;
+  height: 1px;
+  background: #cecece;
+  margin: 16px 0;
+}
+
+.ingredients-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ingredient-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ingredient-name {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.36;
+  color: #1c1c1c;
+}
+
+.ingredient-quantity {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.36;
+  text-align: right;
+  color: #1c1c1c;
+}
+
+.error-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.error-message p {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #1c1c1c;
+  margin: 0;
+}
+
+.error-message button {
+  padding: 10px 20px;
+  background: #ff941a;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+@media (min-width: 1024px) {
+
+  .ingredient-page {
+    padding-right: 100px;
+    padding-left: 100px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+}

@@ -1,0 +1,67 @@
+.veg-nonveg-toggle {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.toggle-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toggle-label {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.36;
+  color: #1c1c1c;
+}
+
+.toggle-switch {
+  position: relative;
+  width: 32px;
+  height: 18px;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.toggle-switch.veg {
+  background: #f3f3f3;
+}
+
+.toggle-switch.veg.active {
+  background: #539a64;
+}
+
+.toggle-switch.nonveg {
+  background: #f3f3f3;
+}
+
+.toggle-switch.nonveg.active {
+  background: #e2574c;
+}
+
+.toggle-circle {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-switch.active .toggle-circle {
+  transform: translateX(14px);
+}
+
+.toggle-switch:focus {
+  outline: 2px solid #ff941a;
+  outline-offset: 2px;
+}
